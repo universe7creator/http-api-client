@@ -1,0 +1,20 @@
+{
+  "name": "HTTP API Client",
+  "slug": "http-api-client",
+  "description": "Lightweight browser-based HTTP API testing tool - the simple Postman alternative",
+  "price": "$19",
+  "status": "building",
+  "features": [
+    "All HTTP methods (GET, POST, PUT, DELETE, PATCH, HEAD, OPTIONS)",
+    "Custom headers editor with presets",
+    "JSON, form-data, and raw body support",
+    "Syntax-highlighted response viewer",
+    "Response time tracking",
+    "curl command export",
+    "Request history (localStorage)",
+    "No account required"
+  ],
+  "tech_stack": ["Vercel", "Vanilla JS", "Tailwind CSS"],
+  "target_audience": "Developers who need quick API testing without Postman's bloat",
+  "started_at": "2026-04-19T04:45:00Z"
+}
